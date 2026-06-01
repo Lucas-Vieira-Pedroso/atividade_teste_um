@@ -12,5 +12,7 @@
     }else{
         echo "<script>console.log('Banco conectado com sucesso!')</script>";
     };
+    //esse if/else serve de verificação para saber se o banco de dados foi linkado corretamente
 
+    // o connect serve para conectar com o banco de dados
 ?>
