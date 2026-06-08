@@ -16,7 +16,7 @@
 
     while($linha = $resultadoTodosUsuarios->fetch_assoc()){
 
-    // o fetch assoc
+    // o fetch assoc é o metodo de pesquisa
 
         echo "  <tr>
                     <td>". $linha['id'] . "</td>
